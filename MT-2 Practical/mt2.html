@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking</title>
+    <link rel="stylesheet" href="mt2.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Hotel Room Booking</h2>
+
+        <form>
+
+            <fieldset>
+                <legend>Guest Details</legend>
+
+                <div class="form-row">
+                    <div class="input-box">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Anita Verma" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="anita@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-box">
+                        <label>PIN Code</label>
+                        <input type="text" placeholder="1100" pattern="[0-9]{6}" required>
+                        <small>PIN code must have 6 digits</small>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Number of Guests</label>
+                        <input type="number" placeholder="9" min="1" max="6" required>
+                        <small>Choose between 1 and 6 guests</small>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Stay Details</legend>
+
+                <div class="form-row">
+                    <div class="input-box">
+                        <label>Check-in Date</label>
+                        <input type="date" placeholder="2027-10-03" required>
+                    </div>
+
+                    <div class="input-box">
+                        <label>Check-out Date</label>
+                        <input type="date" placeholder="2027-12-03" required>
+                    </div>
+                </div>
+
+                <div class="input-box">
+                    <label>Room Type</label>
+                    <select required>
+                        <option value="">-- Select a room --</option>
+                        <option>Single Room</option>
+                        <option>Double Room</option>
+                        <option>Deluxe Room</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <div class="buttons">
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
